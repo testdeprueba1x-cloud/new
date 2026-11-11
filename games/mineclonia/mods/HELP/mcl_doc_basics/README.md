@@ -1,6 +1,11 @@
-# craft_ruin_texture_pack
-A mineclonia texture pack that is also used for craft &amp; ruin
+# Basic help, Mineclonia edition [`mcl_doc_basics`]
 
-Patreon: https://www.patreon.com/c/Gerold55
+Adds basic help texts about Minetest, controls, gameplay and other basics.
+This mod uses the Documentation System [`doc`] as a basis and adds these
+categories:
 
-Discord: https://discord.gg/KXv4jPmJbz
+* Basics: Basic gameplay information (e.g. how to craft)
+* Advanced usage: Advanced Minetest information (not gameplay-releavant) for power users (e.g. how to use commands)
+
+## License
+Everything in this mod is licensed under the MIT License.

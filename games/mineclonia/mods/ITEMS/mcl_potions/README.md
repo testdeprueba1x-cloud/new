@@ -1,6 +1,12 @@
-# craft_ruin_texture_pack
-A mineclonia texture pack that is also used for craft &amp; ruin
+# Potions
 
-Patreon: https://www.patreon.com/c/Gerold55
+## License
+MIT License
 
-Discord: https://discord.gg/KXv4jPmJbz
+## Media
+
+### Textures
+See main Mineclonia README.md file
+
+### Sounds
+CC0

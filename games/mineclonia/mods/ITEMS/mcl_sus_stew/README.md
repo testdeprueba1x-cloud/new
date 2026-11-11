@@ -1,6 +1,9 @@
-# craft_ruin_texture_pack
-A mineclonia texture pack that is also used for craft &amp; ruin
+# mcl_sus_stew
 
-Patreon: https://www.patreon.com/c/Gerold55
+This Mod adds Suspicious Stews for Mineclonia
 
-Discord: https://discord.gg/KXv4jPmJbz
+## License
+GNU General Public License version 3
+
+## Media
+The texture for the suspicious stew is from the Minecraft resourcepack "Pixel Perfection Legacy" (https://www.curseforge.com/minecraft/texture-packs/pixel-perfection-legacy), wich is licensed under CC BY-SA 4.0 (Creative Commons license)

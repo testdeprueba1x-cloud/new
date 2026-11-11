@@ -1,6 +1,4 @@
-# craft_ruin_texture_pack
-A mineclonia texture pack that is also used for craft &amp; ruin
+# mcl_playerinfo compat mod
 
-Patreon: https://www.patreon.com/c/Gerold55
-
-Discord: https://discord.gg/KXv4jPmJbz
+The functionality of mcl_playerinfo has been merged into mcl_player. This mod
+simple mod provides compatibility to the fields of old mcl_playerinfo.

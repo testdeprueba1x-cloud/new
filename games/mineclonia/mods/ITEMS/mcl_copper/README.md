@@ -1,6 +1,7 @@
-# craft_ruin_texture_pack
-A mineclonia texture pack that is also used for craft &amp; ruin
+# Mineclonia Copper
 
-Patreon: https://www.patreon.com/c/Gerold55
+by NO11
 
-Discord: https://discord.gg/KXv4jPmJbz
+Adds copper ore, blocks and items.
+
+![screenshot](./screenshot.png)

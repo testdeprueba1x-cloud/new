@@ -1,6 +1,11 @@
-# craft_ruin_texture_pack
-A mineclonia texture pack that is also used for craft &amp; ruin
+# mcl_cartography_table
 
-Patreon: https://www.patreon.com/c/Gerold55
+Cartography Tables, by PrairieWind
 
-Discord: https://discord.gg/KXv4jPmJbz
+Adds Cartography Tables to Mineclonia.
+
+## License
+LGPLv2.1
+
+## Media
+See the main Mineclonia README.md file.

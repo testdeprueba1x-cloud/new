@@ -1,6 +1,8 @@
-# craft_ruin_texture_pack
-A mineclonia texture pack that is also used for craft &amp; ruin
+# Extended Tooltip (`tt`)
+This mod extends the tooltip of items to add more informative texts.
 
-Patreon: https://www.patreon.com/c/Gerold55
+The mod itself does nothing and is meant to be integrated into
+games to use the API to define custom tooltips (see `API.md`).
 
-Discord: https://discord.gg/KXv4jPmJbz
+## License
+MIT License.

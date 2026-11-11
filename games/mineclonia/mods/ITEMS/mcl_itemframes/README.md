@@ -1,6 +1,8 @@
-# craft_ruin_texture_pack
-A mineclonia texture pack that is also used for craft &amp; ruin
+# `mcl_itemframes`
 
-Patreon: https://www.patreon.com/c/Gerold55
+Adds item frames and an API to register them (see `API.md` for reference).
 
-Discord: https://discord.gg/KXv4jPmJbz
+
+## Credits
+
+* `mcl_itemframes_frame.obj` by Emory Fontana (CC BY-SA 4.0)

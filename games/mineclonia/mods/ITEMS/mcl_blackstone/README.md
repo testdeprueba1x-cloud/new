@@ -1,6 +1,11 @@
-# craft_ruin_texture_pack
-A mineclonia texture pack that is also used for craft &amp; ruin
+# Blackstone Mod
 
-Patreon: https://www.patreon.com/c/Gerold55
+This mod adds new Blocks: Blackstone, Basalt, Soul Fire, Soul Torch etc.
 
-Discord: https://discord.gg/KXv4jPmJbz
+## Version:
+
+Its version 1.0.2
+
+## License
+
+CC BY-SA 4.0

@@ -1,6 +1,11 @@
-# craft_ruin_texture_pack
-A mineclonia texture pack that is also used for craft &amp; ruin
+Smoker for Mineclonia.
+Heavily based on Minetest Game (default/furnace.lua) and the Mineclonia Furnaces.
 
-Patreon: https://www.patreon.com/c/Gerold55
+## Credits
+PrairieWind.
 
-Discord: https://discord.gg/KXv4jPmJbz
+## License of source code
+LGPLv2.1
+
+## License of media
+See the main Mineclonia README.md file.

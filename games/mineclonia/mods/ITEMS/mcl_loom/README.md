@@ -1,6 +1,20 @@
-# craft_ruin_texture_pack
-A mineclonia texture pack that is also used for craft &amp; ruin
+# mcl_loom
 
-Patreon: https://www.patreon.com/c/Gerold55
+Adds Looms to Mineclonia. Used to add patterns to banners.
 
-Discord: https://discord.gg/KXv4jPmJbz
+## Credit
+
+by PrairieWind
+
+## License
+
+LGPLv2.1
+
+## Media
+
+loom_bottom.png
+loom_front.png
+loom_side.png
+loom_top.png
+License: CC BY-SA 4.0
+Author: MrRar
