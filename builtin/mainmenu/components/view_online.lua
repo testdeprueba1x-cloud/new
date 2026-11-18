@@ -615,7 +615,6 @@ function view_online.render(st, th)
 	local filters = {
 		{ id = "all",    name = "btn_filter_all",    label = fgettext("All"),        tip = fgettext("Show all online servers") },
 		{ id = "fav",    name = "btn_filter_fav",    label = fgettext("Favorites"),  tip = fgettext("Show only bookmarked favorite servers") },
-		{ id = "compat", name = "btn_filter_compat", label = fgettext("Compatible"), tip = fgettext("Show only servers compatible with your Luanti version") },
 	}
 
 	for _, flt in ipairs(filters) do
@@ -894,11 +893,6 @@ function view_online.render(st, th)
 			"btn_tile_players", "server_view_clients.png", players_val, fgettext("Online"),
 			info_tab == "players", players_clr,
 			fgettext("Click to view active online player roster"))
-
-		render_metric_tile(12.55, 3.16, 2.58, 0.78,
-			"btn_tile_engine", "settings_info.png", ver_val:sub(1, 10), fgettext("Engine"),
-			info_tab == "engine", th.colors.text_secondary,
-			fgettext("Click to view engine compatibility and gameplay rules"))
 
 		local mods_tip = (mod_count > 0)
 			and fgettext("Click to inspect complete list of all $1 server mods", mod_count)
@@ -1382,14 +1376,6 @@ function view_online.render(st, th)
 
 				local markup = table.concat(ht_parts, "")
 				table.insert(fs, string.format("hypertext[12.75,4.60;4.90,3.10;server_mod_info;%s]", core.formspec_escape(markup)))
-
-				-- Interactive secondary button to switch directly to the Engine tab
-				table.insert(fs, th.button_secondary(
-					12.75, 7.78, 4.90, 0.46,
-					"btn_tile_engine",
-					"ℹ " .. fgettext("Switch to Engine tab for rules"),
-					fgettext("View engine compatibility and gameplay rules")
-				))
 			end
 
 		else
@@ -1464,22 +1450,6 @@ function view_online.render(st, th)
 		local fav_icon = selected_server.is_favorite and "server_favorite_delete.png" or "server_favorite.png"
 		local fav_tip = selected_server.is_favorite and fgettext("Remove server from favorites") or fgettext("Add server to favorites")
 		table.insert(fs, th.button_icon(12.55, slot_y, 0.72, slot_h, "btn_add_favorite", defaulttexturedir .. fav_icon, fav_tip))
-
-		-- Slot 2: Server Website Button (Fixed x = 13.40, w = 0.72)
-		if selected_server.url and selected_server.url ~= "" then
-			table.insert(fs, th.button_icon(13.40, slot_y, 0.72, slot_h, "btn_server_url", defaulttexturedir .. "server_url.png", fgettext("Open server website: $1", selected_server.url)))
-		else
-			local menupath = custom_menupath or core.get_mainmenu_path()
-			local unavail_icon = menupath .. DIR_DELIM .. "textures" .. DIR_DELIM .. "icon_server_url_unavailable.png"
-			local f_icon = io.open(unavail_icon, "r")
-			if f_icon then
-				f_icon:close()
-			else
-				unavail_icon = defaulttexturedir .. "server_url_unavailable.png"
-			end
-			table.insert(fs, string.format("image[13.40,%f;0.72,%f;%s]", slot_y, slot_h, core.formspec_escape(unavail_icon)))
-			table.insert(fs, th.tooltip_area(13.40, slot_y, 0.72, slot_h, fgettext("No server website available")))
-		end
 
 		-- Slot 3: Register Button (Fixed x = 14.25, w = 3.60)
 		if enable_split then

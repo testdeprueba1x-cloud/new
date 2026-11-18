@@ -322,54 +322,9 @@ function view_local.render(st, th)
 		end
 	end
 
-	-- Select up to 2 games to display as quick-filter pills (sorted by last played, ensuring active game is shown)
-	local sorted_games = (pkgmgr.get_games_by_last_played and pkgmgr.get_games_by_last_played()) or (pkgmgr.games or {})
-	local active_game_obj = nil
-	for _, g in ipairs(sorted_games) do
-		if g.id == current_game_id then
-			active_game_obj = g
-			break
-		end
-	end
-
-	local displayed_games = {}
-	if active_game_obj then
-		table.insert(displayed_games, active_game_obj)
-	end
-	for _, g in ipairs(sorted_games) do
-		if #displayed_games >= 2 then break end
-		if not active_game_obj or g.id ~= active_game_obj.id then
-			table.insert(displayed_games, g)
-		end
-	end
-
-	-- Sort displayed badges based on last played game
-	table.sort(displayed_games, function(a, b)
-		local ta = (pkgmgr.get_game_last_played and pkgmgr.get_game_last_played(a.id)) or 0
-		local tb = (pkgmgr.get_game_last_played and pkgmgr.get_game_last_played(b.id)) or 0
-		if ta ~= tb then
-			return ta > tb
-		end
-		return (a.title or a.id):lower() < (b.title or b.id):lower()
-	end)
-
-	-- Filter Buttons starting at 7.85 (Matches Play Online filter tabs layout)
-	local game_x = 7.85
-	for _, game in ipairs(displayed_games) do
-		local is_active = (game.id == current_game_id)
-		local btn_name = "game_select_" .. game.id
-		local title = game.title or game.id
-		table.insert(fs, th.button_tab(game_x, 0.38, 1.70, 0.65, btn_name, ui_list.truncate(title, 9), is_active, title))
-		game_x = game_x + 1.85
-	end
-
-	-- Change Game Grid Shortcut Button (Positioned at 11.55 when 2 games are shown)
-	table.insert(fs, th.button_secondary(game_x, 0.38, 1.70, 0.65, "btn_nav_to_games", fgettext("All Games"), fgettext("Open the Game Chooser grid")))
-
 	table.insert(fs, th.button_secondary(13.45, 0.38, 3.60, 0.65, "world_create", "+ " .. fgettext("New World"), fgettext("Create a new world")))
 
 	-- Shortcut to ContentDB to install new games (Matches Play Online refresh button at 17.20, 0.38, 0.65, 0.65)
-	table.insert(fs, th.button_icon(17.20, 0.38, 0.65, 0.65, "game_open_cdb", (defaulttexturedir or "") .. "plus.png", fgettext("Install new games from ContentDB")))
 
 	----------------------------------------------------------------------------
 	-- Main Split Area: Left = Worlds List, Right = Details & Launch
