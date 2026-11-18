@@ -5,8 +5,6 @@ local sidebar = {}
 
 function sidebar.render(st, th)
 	local fs = {}
-	local logofile = defaulttexturedir .. "logo.png"
-	local version = core.get_version()
 	local active_tab = st.active_tab
 
 	-- Sidebar base background & voxel border
@@ -15,11 +13,6 @@ function sidebar.render(st, th)
 	table.insert(fs, string.format("box[3.26,0;0.04,12.0;%s]", th.colors.sidebar_border))
 
 	-- Top Brand Section
-	table.insert(fs, string.format("image[0.35,0.35;0.75,0.75;%s]", core.formspec_escape(logofile)))
-	table.insert(fs, "style_type[label;font=bold;textcolor=" .. th.colors.brand_green_hover .. "]")
-	table.insert(fs, "label[1.25,0.7;LUANTI]")
-	table.insert(fs, "style_type[label;font=normal;textcolor=" .. th.colors.text_muted .. "]")
-	table.insert(fs, string.format("label[0.35,1.25;v%s]", core.formspec_escape(version.string)))
 	table.insert(fs, string.format("box[0.25,1.55;2.8,0.02;%s]", th.colors.sidebar_border))
 
 	-- Navigation Menu Items (including Games Chooser)
@@ -27,8 +20,6 @@ function sidebar.render(st, th)
 		{ id = "games",   name = "nav_games",   label = fgettext("Games") },
 		{ id = "local",   name = "nav_local",   label = fgettext("Local Game") },
 		{ id = "online",  name = "nav_online",  label = fgettext("Play Online") },
-		{ id = "content", name = "nav_content", label = fgettext("ContentDB") },
-		{ id = "about",   name = "nav_about",   label = fgettext("About") },
 	}
 
 	local start_y = 1.95

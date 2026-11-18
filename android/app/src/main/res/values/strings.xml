@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-	<string name="label">BlockCraft</string>
+	<string name="label">Cube Lands</string>
 	<string name="loading">Loading&#8230;</string>
 	<string name="notification_channel_name">General notification</string>
-	<string name="notification_channel_description">Notifications from BlockCraft</string>
-	<string name="unzip_notification_title">Loading BlockCraft</string>
+	<string name="notification_channel_description">Notifications from Cube Lands</string>
+	<string name="unzip_notification_title">Loading Cube Lands</string>
 	<string name="unzip_notification_description">Less than 1 minute&#8230;</string>
-	<string name="game_notification_title">BlockCraft is running</string>
+	<string name="game_notification_title">Cube Lands is running</string>
 	<string name="ime_dialog_done">Done</string>
 	<string name="no_web_browser">No web browser found</string>
 </resources>
