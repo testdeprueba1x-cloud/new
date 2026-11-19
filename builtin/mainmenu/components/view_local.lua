@@ -469,7 +469,7 @@ function view_local.render(st, th)
 			local is_selected = (r_idx == selected_filtered_row)
 			local winfo = get_world_info(w)
 			local world_game = pkgmgr.find_by_gameid(w.gameid)
-			local g_title = (world_game and world_game.title) or w.gameid
+			local g_title = "Cube Lands"
 			local icon = (world_game and ((world_game.menuicon_path ~= "" and world_game.menuicon_path) or (world_game.icon_path ~= "" and world_game.icon_path))) or (defaulttexturedir .. "blank.png")
 
 			local cells
