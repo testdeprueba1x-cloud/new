@@ -101,7 +101,6 @@ public class MainActivity extends AppCompatActivity {
                 @Override
                 public void onInitSuccess(LevelPlayConfiguration configuration) {
                         Log.i("LevelPlay", "Initialization succeeded");
-                        LevelPlay.launchTestSuite(getApplicationContext());
                 }
         };
         @SuppressLint("UnspecifiedRegisterReceiverFlag")
@@ -110,7 +109,6 @@ public class MainActivity extends AppCompatActivity {
 		super.onCreate(savedInstanceState);
 		setContentView(R.layout.activity_main);
 
-                LevelPlay.setMetaData("is_test_suite", "enable");
                 LevelPlayInitRequest initRequest = new LevelPlayInitRequest.Builder(LEVELPLAY_APP_KEY).build();
                 LevelPlay.init(this, initRequest, initListener);
 

@@ -3,7 +3,7 @@ apply plugin: 'com.android.application'
 android {
 	ndkVersion "$ndk_version"
 	defaultConfig {
-		applicationId 'com.blockcraft.buildinggame2'
+		applicationId 'com.cubeland.game'
 		minSdkVersion 21
 		compileSdk = 36
 		targetSdkVersion 36
