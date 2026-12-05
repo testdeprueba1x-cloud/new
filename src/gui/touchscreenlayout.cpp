@@ -149,6 +149,8 @@ static const char *buttons_crosshair = enum_to_string(es_TouchInteractionStyle, 
 
 bool ButtonLayout::isButtonAllowed(touch_gui_button_id id)
 {
+	if (id == chat_id || id == toggle_chat_id)
+		return false;
 	if (id == dig_id || id == place_id)
 		return g_settings->get("touch_interaction_style") == buttons_crosshair;
 	if (id == aux1_id)
